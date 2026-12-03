@@ -19,4 +19,12 @@
 # count=0
 # for x in[10,20,30]:
 #     count=count+1
-# print(count)
+# print(count) 
+
+# import sys
+# lst=(1,2,23,55)
+# print(sys.getsizeof(list))
+
+# import sys
+# tup=(1,2,23,55)
+# print(sys.getsizeof(tuple))
